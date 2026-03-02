@@ -1,7 +1,7 @@
 
 # Hi 👋, I'm Roberto Pavez
 
-💻 Data Analyst | Machine Learning Enthusiast 
+💻 Industrial Civil Engineer
 
 I'm Roberto Pavez from Santiago,Chile 🇨🇱.  
 I finished my degree with a strong focus on **Machine Learning applied for predict the waiting times for ships in the Port of Coquimbo**.
